@@ -127,10 +127,9 @@ end
 ---@param filepath string
 ---@return any?
 M.load_json_file = function(filepath)
-  local json = require("overseer.json")
   local content = M.read_file(filepath)
   if content then
-    return json.decode(content)
+    return vim.json.decode(content)
   end
 end
 
