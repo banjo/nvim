@@ -1,6 +1,8 @@
 return {
   "danielfalk/smart-open.nvim",
   branch = "0.2.x",
+  -- loaded by `require("telescope").extensions.smart_open` in keymaps.lua
+  lazy = true,
   config = function()
     require("telescope").load_extension("smart_open")
   end,

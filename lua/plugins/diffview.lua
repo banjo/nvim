@@ -1,5 +1,6 @@
 return {
   "sindrets/diffview.nvim",
+  event = "VeryLazy",
   config = function()
     vim.api.nvim_set_hl(0, "DiffChange", { bg = "#5a6e87" })
     vim.api.nvim_set_hl(0, "DiffText", { bg = "#a3b7cf", bold = true })

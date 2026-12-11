@@ -1,5 +1,4 @@
 local Util = require("lazyvim.util")
-local telescope = require("telescope.builtin")
 
 return {
   {
@@ -26,7 +25,7 @@ return {
       {
         "<leader>fr",
         function()
-          telescope.oldfiles({ only_cwd = true })
+          require("telescope.builtin").oldfiles({ only_cwd = true })
         end,
         desc = "Find Recent Files",
       },

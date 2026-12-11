@@ -2,6 +2,7 @@ return {
   {
     "akinsho/git-conflict.nvim",
     version = "*",
+    event = "LazyFile",
     config = function()
       vim.keymap.set("n", "<leader>gxc", "<Plug>(git-conflict-ours)", { desc = "Current (Ours)" })
       vim.keymap.set("n", "<leader>gxi", "<Plug>(git-conflict-theirs)", { desc = "Incoming (Theirs)" })
@@ -45,6 +46,7 @@ return {
   },
   {
     "lionyxml/gitlineage.nvim",
+    keys = { { "<leader>gl", mode = { "n", "v" }, desc = "Git Lineage" } },
     dependencies = {
       "sindrets/diffview.nvim", -- optional, for open_diff feature
     },

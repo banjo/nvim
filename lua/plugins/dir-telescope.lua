@@ -1,8 +1,8 @@
-local keys = require("lazy.core.handler.keys")
 return {
   "princejoogie/dir-telescope.nvim",
-  -- telescope.nvim is a required dependency
-  requires = { "nvim-telescope/telescope.nvim" },
+  -- loaded by `:Telescope dir ...` through the extension require
+  lazy = true,
+  dependencies = { "nvim-telescope/telescope.nvim" },
   config = function()
     require("dir-telescope").setup({
       -- these are the default options set

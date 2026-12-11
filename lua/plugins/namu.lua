@@ -1,5 +1,9 @@
 return {
   "bassamsdata/namu.nvim",
+  cmd = "Namu",
+  keys = {
+    { "<leader>ss", "<cmd>Namu symbols<cr>", desc = "Search Symbols Namu", silent = true },
+  },
   config = function()
     require("namu").setup({
       -- Enable the modules you want
@@ -24,12 +28,6 @@ return {
           },
         },
       },
-    })
-    -- === Suggested Keymaps: ===
-    vim.keymap.set("n", "<leader>ss", ":Namu symbols<cr>", {
-      desc = "Search Symbols Namu",
-      silent = true,
-      noremap = true,
     })
     -- vim.keymap.set("n", "<leader>th", ":Namu colorscheme<cr>", {
     --   desc = "Colorscheme Picker",
