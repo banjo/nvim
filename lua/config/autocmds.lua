@@ -213,3 +213,17 @@ vim.api.nvim_create_autocmd("FocusGained", {
     end
   end,
 })
+
+-- Workaround for neovim#42096 (fixed in 0.13, remove after upgrading): an error on exit,
+-- e.g. a failed ShaDa write, makes the server wait for Enter after its terminal is gone,
+-- leaving an orphan `nvim --embed` that grows to several GB. When the last UI leaves,
+-- write ShaDa with errors silenced and skip the write on exit.
+vim.api.nvim_create_autocmd("UILeave", {
+  group = vim.api.nvim_create_augroup("exit_without_ui", { clear = true }),
+  callback = function()
+    if vim.v.exiting == vim.NIL and #vim.api.nvim_list_uis() == 0 then
+      vim.cmd("silent! wshada")
+      vim.o.shada = ""
+    end
+  end,
+})
