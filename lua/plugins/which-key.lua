@@ -12,7 +12,7 @@ return {
         { "<leader>a", group = "ai" },
         { "<leader>A", group = "aider" },
         { "<leader>gd", group = "diffview" },
-        { "<leader>h", desc = "Arrow" },
+        -- { "<leader>h", desc = "Arrow" }, -- arrow.nvim is disabled
         { "<leader>gx", desc = "Git Conflict" },
         { "<leader>sa", desc = "Search Auto Commands", hidden = true },
         { "<leader>sc", desc = "Search Command History", hidden = true },

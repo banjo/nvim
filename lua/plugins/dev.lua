@@ -9,6 +9,8 @@ end
 return {
   {
     "banjo/contextfiles.nvim",
+    -- only used by codecompanion, which is disabled
+    enabled = false,
     dev = should_use_dev("contextfiles.nvim"),
   },
   {

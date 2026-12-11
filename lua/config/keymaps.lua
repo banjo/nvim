@@ -257,11 +257,11 @@ vim.keymap.set("n", "öw", diagnostic_goto(false, "WARN"), { desc = "Prev Warnin
 vim.keymap.set("n", "<leader>xn", "<cmd>Noice<CR>", { desc = "Noice Messages" })
 vim.keymap.set("n", "<leader>xe", "<cmd>NoiceErrors<CR>", { desc = "Noice Errors" })
 
--- treewalker (with iterm2)
-vim.api.nvim_set_keymap("n", "˛", ":Treewalker Left<CR>", { noremap = true, silent = true })
-vim.api.nvim_set_keymap("n", "√", ":Treewalker Down<CR>", { noremap = true, silent = true })
-vim.api.nvim_set_keymap("n", "ª", ":Treewalker Up<CR>", { noremap = true, silent = true })
-vim.api.nvim_set_keymap("n", "ﬁ", ":Treewalker Right<CR>", { noremap = true, silent = true })
+-- treewalker (with iterm2), disabled together with the plugin in plugins/tree-sitter.lua
+-- vim.api.nvim_set_keymap("n", "˛", ":Treewalker Left<CR>", { noremap = true, silent = true })
+-- vim.api.nvim_set_keymap("n", "√", ":Treewalker Down<CR>", { noremap = true, silent = true })
+-- vim.api.nvim_set_keymap("n", "ª", ":Treewalker Up<CR>", { noremap = true, silent = true })
+-- vim.api.nvim_set_keymap("n", "ﬁ", ":Treewalker Right<CR>", { noremap = true, silent = true })
 
 -- Define the function to show key press
 local function showKeyPress()

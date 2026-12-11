@@ -1,5 +1,6 @@
 return {
   "andrewferrier/debugprint.nvim",
+  enabled = false,
   event = "VeryLazy",
   opts = {
     keymaps = {

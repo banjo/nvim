@@ -41,6 +41,7 @@ return {
   -- uninstalled from mason (mason auto-starts every installed server). Without it, next
   -- edit suggestions (<tab> below) are inactive; only the opencode CLI integration is used.
   "folke/sidekick.nvim",
+  enabled = false,
   opts = {
     cli = {
       tools = {

@@ -16,6 +16,7 @@ return {
   },
   {
     "aaronik/treewalker.nvim",
+    enabled = false,
     cmd = "Treewalker",
     opts = {
       highlight = true, -- Whether to briefly highlight the node after jumping to it
